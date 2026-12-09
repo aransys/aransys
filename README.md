@@ -8,7 +8,7 @@
 
 ## 💻 About Me
 
-- 🎓 **Year 1 Computer Science** student at **Leeds Beckett University**
+- 🎓 **Year 2 Computer Science** student at **Leeds Beckett University**
 - 🏆 Completed **Level 5 Web Apps Development** at New City College London with **Distinction** (2024/2025)
 - 🇱🇹 Served in the **Lithuanian Professional Army**
 - 🥋 Trained in **MMA, Muay Thai & Kickboxing**
@@ -33,7 +33,7 @@ const skills = {
 
 ## 🔥 Featured Projects
 
-### 🏆 [QuickGigs Platform](https://quickgigs-django.onrender.com/)
+### 🏆 [QuickGigs Platform](https://quickgigs-django-one.vercel.app)
 Full-stack freelance marketplace with user authentication, Stripe payment integration, and complete CRUD operations.  
 **Tech:** Django • Python • PostgreSQL • Stripe API  
 [View Code →](https://github.com/aransys/quickgigs-django)
@@ -65,4 +65,3 @@ My personal portfolio with Matrix trilogy theme switcher and smooth animations.
 ---
 
 💡 *"Building the future, one line of code at a time."*
-
